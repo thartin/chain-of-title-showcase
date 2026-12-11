@@ -2,7 +2,7 @@
 
 **Software for *Proof of Origin*: provenance tagging for creative works, signed labels on AI outputs, and royalties paid automatically by smart contracts.**
 
-By **Adam Hatefi** · [Owrang Studios](https://owrang.io/studios/) · Under construction
+By **Adam Hatefi** · [Owrang Solutions](https://owrang.io/solutions/) · In development
 
 > This is a showcase repository. It describes the project and how it is built; the source code is not included here.
 
@@ -12,7 +12,7 @@ By **Adam Hatefi** · [Owrang Studios](https://owrang.io/studios/) · Under cons
 
 Generative AI is trained on, and produces work derived from, creative work whose owners are rarely asked and rarely paid. Lawsuits are slow and case-by-case, and there is no shared record of who made what, on what terms, or what an AI system actually used.
 
-*Proof of Origin: A Blockchain Framework for Automated Copyright Enforcement in the Generative AI Era*, a paper by Adam Hatefi, proposes a fix built on three pillars. Chain of Title turns that paper into working software:
+*Proof of Origin: A Blockchain Framework for Automated Copyright Enforcement in the Generative AI Era*, a paper by Adam Hatefi, proposes a fix built on three pillars. Chain of Title turns that paper into working software. Owrang Solutions, the software division of Owrang Company, lists it as *Copyright enforcement for generative-AI training*.
 
 | Pillar | What the software provides |
 |---|---|
@@ -67,7 +67,7 @@ Each side can deploy its half on its own. Neither needs permission from the othe
 
 ## Where it stands (November 2026)
 
-Under construction, at its first milestone. Nothing here is ready for real funds.
+In development. The core smart contracts and their test suites are being built. Nothing is ready for real funds.
 
 ---
 
