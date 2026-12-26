@@ -116,5 +116,5 @@ Chain of Title is in development, with its core smart contracts and their test s
 ### About this repository
 
 This repository does not contain any of the project's source code.
-Copyright © 2026 Adam Hatefi. All rights reserved.
+Copyright © 2026 Owrang Studios Inc. All rights reserved.
 Questions about the project can be sent through the contact page at [owrang.io/contact](https://owrang.io/contact/).
